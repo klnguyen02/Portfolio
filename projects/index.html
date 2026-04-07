@@ -5,37 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="../main.css">
   </head>
-  <p><a href="../index.html">← Back to Home</a></p>
-  <body>
-    <h1>Academic Projects</h1>
-    <p>
-      These projects reflect my experience with systems programming, networking,
-      operating systems, and concurrent programming in C.
-    </p>
+<body>
+    <p><a href="../index.html" class="back-button">← Back to Home</a></p>
 
-    <div class="project-card">
-      <h2>TCP Web Server</h2>
-      <p> ...</p>
-      <p>
-        This group project involved creating a TCP-based web server in C that can
-        handle multiple simultaneous client requests. The goal was to better
-        understand how servers communicate with browsers and manage network traffic.
-        I implemented functionality to receive requests, process them, and send
-        responses back to clients while supporting multiple connections. This
-        project demonstrates my understanding of computer networks, socket
-        programming, and server-side application design.
-      </p>
-      <p><strong>Built with:</strong> C, sockets, TCP</p>
-      <p> ... </p>
-      <p>
-        <a href="https://github.com/jellyboxmeow/CSCI-3308-Group4Project" target="_blank">View on GitHub</a>
-      </p>
-    </div>
+    <div class="hobbies-page">
+      <h1>My Projects</h1>
 
-    <div class="project-card">
-      <h2>Predictive Page Replacement Simulator</h2>
-              <p> ... </p>
-      <p>
+      <div class="hobby-card">
+        <div class="hobby-text">
+          <h3>Predictive Page Replacement Simulator</h3>
+          <p>
         This project simulates a demand-paging environment and evaluates different
         memory management strategies, including the Least Recently Used algorithm.
         I built this project in C to explore how operating systems manage memory
@@ -43,20 +22,18 @@
         page transition tracking, and confidence-based prefetching. This project
         highlights my understanding of operating systems concepts, simulation
         design, and problem-solving through low-level systems programming.
-      </p>
-      <p><strong>Built with:</strong> C, memory simulation, LRU</p>
-            <p> ... </p>
-
-      <p>
+     Built with: C, memory simulation, LRU
+            </p>
+        <p>
         <a href="https://github.com/klnguyen02/Predictive-Page-Replacement-Simulator" target="_blank">View on GitHub</a>
       </p>
-    </div>
+        </div>
+      </div>
 
-    <div class="project-card">
-      <h2>Multi-Threaded Resolver</h2>
-            <p> ... </p>
-
-      <p>
+      <div class="hobby-card">
+        <div class="hobby-text">
+          <h3>Multi-Threaded Resolver</h3>
+ <p>
         This project is a concurrent hostname resolution tool built using a
         producer-consumer architecture in C. Its purpose was to resolve hostnames
         efficiently while handling multiple requests at the same time. I used
@@ -64,13 +41,35 @@
         and synchronization with mutexes and condition variables. This project
         demonstrates my skills in multithreading, synchronization, and writing
         reliable systems-level code in C.
-      </p>
-      <p><strong>Built with:</strong> C, pthreads, mutexes, condition variables</p>
-            <p> ... </p>
-
+Built with: C, pthreads, mutexes, condition variables
+</p>
       <p>
         <a href="https://github.com/klnguyen02/Multi-Threaded-Resolver" target="_blank">View on GitHub</a>
       </p>
+        </div>
+      </div>
+
+      <div class="hobby-card">
+        <div class="hobby-text">
+          <h3>TCP Web Server</h3>
+          <p>
+This group project involved creating a TCP-based web server in C that can
+        handle multiple simultaneous client requests. The goal was to better
+        understand how servers communicate with browsers and manage network traffic.
+        I implemented functionality to receive requests, process them, and send
+        responses back to clients while supporting multiple connections. This
+        project demonstrates my understanding of computer networks, socket
+        programming, and server-side application design. Built with:</strong> C, sockets, TCP
+
+      </p>
+      <p>
+        <a href="https://github.com/jellyboxmeow/CSCI-3308-Group4Project" target="_blank">View on GitHub</a>
+      </p>
+          </p>
+        </div>
+      </div>
     </div>
   </body>
 </html>
+
+
