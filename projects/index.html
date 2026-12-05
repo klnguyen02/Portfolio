@@ -1,167 +1,36 @@
-<!-- <!DOCTYPE html>
-<html>
-  <head>
-    <title>Projects</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="../main.css">
-  </head>
-<body>
-    <p><a href="../index.html" class="back-button">← Back to Home</a></p>
-
-    <div class="hobbies-page">
-      <h1>My Projects</h1>
-
-      <div class="hobby-card">
-        <div class="hobby-text">
-          <h3>Predictive Page Replacement Simulator</h3>
-          <p>
-        This project simulates a demand-paging environment and evaluates different
-        memory management strategies, including the Least Recently Used algorithm.
-        I built this project in C to explore how operating systems manage memory
-        efficiently and reduce page faults. I implemented timestamp-based LRU,
-        page transition tracking, and confidence-based prefetching. This project
-        highlights my understanding of operating systems concepts, simulation
-        design, and problem-solving through low-level systems programming.
-     Built with: C, memory simulation, LRU
-            </p>
-        <p>
-        <a href="https://github.com/klnguyen02/Predictive-Page-Replacement-Simulator" target="_blank">View on GitHub</a>
-      </p>
-        </div>
-      </div>
-
-      <div class="hobby-card">
-        <div class="hobby-text">
-          <h3>Multi-Threaded Resolver</h3>
- <p>
-        This project is a concurrent hostname resolution tool built using a
-        producer-consumer architecture in C. Its purpose was to resolve hostnames
-        efficiently while handling multiple requests at the same time. I used
-        thread pools for requesters and resolvers, a thread-safe bounded buffer,
-        and synchronization with mutexes and condition variables. This project
-        demonstrates my skills in multithreading, synchronization, and writing
-        reliable systems-level code in C.
-Built with: C, pthreads, mutexes, condition variables
-</p>
-      <p>
-        <a href="https://github.com/klnguyen02/Multi-Threaded-Resolver" target="_blank">View on GitHub</a>
-      </p>
-        </div>
-      </div>
-
-      <div class="hobby-card">
-        <div class="hobby-text">
-          <h3>TCP Web Server</h3>
-          <p>
-This group project involved creating a TCP-based web server in C that can
-        handle multiple simultaneous client requests. The goal was to better
-        understand how servers communicate with browsers and manage network traffic.
-        I implemented functionality to receive requests, process them, and send
-        responses back to clients while supporting multiple connections. This
-        project demonstrates my understanding of computer networks, socket
-        programming, and server-side application design. Built with:</strong> C, sockets, TCP
-
-      </p>
-      <p>
-        <a href="https://github.com/jellyboxmeow/CSCI-3308-Group4Project" target="_blank">View on GitHub</a>
-      </p>
-          </p>
-        </div>
-      </div>
-    </div>
-  </body>
-</html>
-
- -->
-
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#F6F0E6">
-    <meta name="description" content="Selected programming projects by Kristina Nguyen.">
-    <title>Projects — Kristina Nguyen</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="../editorial.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#EAF2F8">
+<meta name="description" content="UX case studies and programming projects by Kristina Nguyen.">
+<title>Work — Kristina Nguyen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../editorial.css">
 </head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="wordmark" href="../index.html" aria-label="Kristina Nguyen, home">kristina<span>.</span></a>
+<nav class="main-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects/index.html" aria-current="page">Work</a><a href="../Aboutme/index.html">About</a><a href="../stuff/index.html">Interests</a><a href="../social/index.html">Connect</a><a class="nav-pill" href="../resume/index.html">Resume</a></nav>
+</div></header>
+<main id="main">
+<section class="page-intro"><div class="container narrow"><p class="kicker">Work</p><h1>Selected <em>projects.</em></h1><p class="lead">UX design work and systems programming projects, plus what I learned building them.</p></div></section>
+<section class="section"><div class="container">
+<h2 class="sr-only">Projects</h2>
+<a class="feature" href="cheyenne-mountain-zoo/index.html"><span class="card-tag">UX case study · New</span><h3>Cheyenne Mountain Zoo website redesign</h3><p>Usability testing, wireframes, and a high fidelity prototype for the zoo’s homepage and ticket purchase flow.</p><span class="card-link">Read case study →</span></a>
+<div class="project-list">
+<article class="project"><p class="kicker">01 / Systems</p><div><h3>Predictive Page Replacement Simulator</h3><p>A demand-paging simulator built in C to explore how operating systems manage memory and reduce page faults. I implemented timestamp-based least recently used (LRU) replacement, page-transition tracking, and confidence-based prefetching.</p><ul class="tags"><li>C</li><li>Operating systems</li><li>LRU</li><li>Simulation</li></ul></div><a class="button button-outline" href="https://github.com/klnguyen02/Predictive-Page-Replacement-Simulator" target="_blank" rel="noopener noreferrer">View code ↗</a></article>
+<article class="project"><p class="kicker">02 / Concurrency</p><div><h3>Multi-Threaded Resolver</h3><p>A concurrent hostname-resolution tool built on the producer-consumer pattern. It uses requester and resolver thread pools, a thread-safe bounded buffer, mutexes, and condition variables.</p><ul class="tags"><li>C</li><li>pthreads</li><li>Concurrency</li><li>Synchronization</li></ul></div><a class="button button-outline" href="https://github.com/klnguyen02/Multi-Threaded-Resolver" target="_blank" rel="noopener noreferrer">View code ↗</a></article>
+<article class="project"><p class="kicker">03 / Networking</p><div><h3>TCP Web Server</h3><p>A group project building a TCP-based web server in C that handles multiple simultaneous client requests. I worked on receiving requests, processing them, and sending responses back to clients.</p><ul class="tags"><li>C</li><li>TCP</li><li>Sockets</li><li>Team project</li></ul></div><a class="button button-outline" href="https://github.com/jellyboxmeow/CSCI-3308-Group4Project" target="_blank" rel="noopener noreferrer">View code ↗</a></article>
+</div></div></section>
 
-<body><a class="skip-link" href="#main">Skip to content</a>
-    <div class="page-shell">
-        <header class="site-header"><a class="wordmark" href="../index.html"
-                aria-label="Kristina Nguyen, home">kristina<span class="wordmark-dot">.</span></a>
-            <nav class="main-nav" aria-label="Main navigation"><a href="../projects/index.html"
-                    aria-current="page">Work</a><a href="../Aboutme/index.html">About</a><a
-                    href="../stuff/index.html">Interests</a><a href="../resume/index.html" class="nav-contact">Résumé
-                    <span aria-hidden="true">↗</span></a></nav>
-        </header>
-        <main id="main">
-            <section class="page-intro"><span class="page-kicker">02 / EXPERIMENT / BUILD / LEARN</span>
-                <h1>Selected <em>projects.</em></h1>
-                <p class="lead">A collection of systems programming projects, experiments, and the things I have learned
-                    by building them.</p>
-            </section>
-            <section class="inner-section">
-                <div class="project-list">
-                    <article class="project-row"><span class="project-index">01 / SYSTEMS</span>
-                        <div class="project-info">
-                            <h2>Predictive Page <em>Replacement Simulator</em></h2>
-                            <p>A demand-paging simulator built in C to explore how operating systems manage memory and
-                                reduce page faults. I implemented timestamp-based least recently used (LRU) replacement,
-                                page-transition tracking, and confidence-based prefetching.</p>
-                            <div class="tag-list"><span class="tag">C</span><span class="tag">Operating
-                                    systems</span><span class="tag">LRU</span><span class="tag">Simulation</span></div>
-                        </div><a class="button button-outline project-action"
-                            href="https://github.com/klnguyen02/Predictive-Page-Replacement-Simulator" target="_blank"
-                            rel="noopener noreferrer">View code ↗</a>
-                    </article>
-                    <article class="project-row"><span class="project-index">02 / CONCURRENCY</span>
-                        <div class="project-info">
-                            <h2>Multi-Threaded <em>Resolver</em></h2>
-                            <p>A concurrent hostname-resolution tool based on the producer-consumer pattern. It uses
-                                requester and resolver thread pools, a bounded shared buffer, mutexes, and condition
-                                variables to coordinate work safely.</p>
-                            <div class="tag-list"><span class="tag">C</span><span class="tag">pthreads</span><span
-                                    class="tag">Concurrency</span><span class="tag">Synchronization</span></div>
-                        </div><a class="button button-outline project-action"
-                            href="https://github.com/klnguyen02/Multi-Threaded-Resolver" target="_blank"
-                            rel="noopener noreferrer">View code ↗</a>
-                    </article>
-                    <article class="project-row"><span class="project-index">03 / NETWORKING</span>
-                        <div class="project-info">
-                            <h2>TCP <em>Web Server</em></h2>
-                            <p>A group project focused on implementing a TCP-based web server in C that supports
-                                multiple client connections. My contributions included receiving requests, processing
-                                them, and returning responses to clients while exploring network and socket programming.
-                            </p>
-                            <div class="tag-list"><span class="tag">C</span><span class="tag">TCP</span><span
-                                    class="tag">Sockets</span><span class="tag">Team project</span></div>
-                        </div><a class="button button-outline project-action"
-                            href="https://github.com/jellyboxmeow/CSCI-3308-Group4Project" target="_blank"
-                            rel="noopener noreferrer">View code ↗</a>
-                    </article>
-                </div>
-            </section>
-            <section class="bottom-prompt">
-                <div><span class="small-heading">MORE ABOUT ME</span>
-                    <h2>Curious about the <em>person?</em></h2>
-                </div><a class="button button-primary" href="../Aboutme/index.html">Get to know me ↗</a>
-            </section>
-        </main>
-        <footer class="site-footer">
-            <div><span class="footer-kicker">THANKS FOR STOPPING BY</span>
-                <p>Let's keep <em>creating.</em></p>
-            </div><a href="../social/index.html" class="footer-link">Say hello <span aria-hidden="true">↗</span></a>
-            <div class="footer-bottom"><span>© <span id="year">2026</span> Kristina Nguyen</span><span>Made with
-                    curiosity & care.</span><a href="#main">Back to top ↑</a></div>
-        </footer>
-    </div>
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-top"><p class="footer-title">Let’s keep <em>creating.</em></p><a class="footer-link" href="../social/index.html">Say hello →</a></div>
+<div class="footer-bottom"><span>© <span id="year">2026</span> Kristina Nguyen</span><a href="#main">Back to top ↑</a></div>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
-
 </html>
