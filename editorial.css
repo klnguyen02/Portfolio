@@ -215,3 +215,14 @@ em{font-style:normal;color:var(--clay);background:var(--squiggle) repeat-x left 
 @media(max-width:600px){.viewer{--vh:min(62vh,480px)}.viewer-arrow{width:36px;height:36px;font-size:22px}.viewer-arrow.prev{left:6px}.viewer-arrow.next{right:6px}}
 @media(prefers-reduced-motion:reduce){.viewer-slides,.viewer.is-live .viewer-slides li{transition:none}}
 .vlabel{margin:var(--s3) 0 var(--s1)}
+
+/* Pain points + notes image, side by side */
+.test-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:var(--s5);align-items:start}
+.test-grid h4{font-family:var(--display);font-size:22px;margin:0 0 var(--s2)}
+.test-grid .figure img{width:100%;height:auto;max-width:none}
+.test-list{margin:0;padding-left:1.2em}
+.test-list>li{margin:0 0 var(--s2)}
+.test-list ul{margin:var(--s1) 0 0;padding-left:1.2em;list-style:circle}
+.test-list ul li{margin:4px 0}
+.changes h4{font-family:var(--display);font-size:22px;margin:0 0 var(--s2)}
+@media(max-width:900px){.test-grid{grid-template-columns:minmax(0,1fr);gap:var(--s3)}}
