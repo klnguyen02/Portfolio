@@ -143,10 +143,14 @@ em{font-style:normal;color:var(--clay);background:var(--squiggle) repeat-x left 
 .pills a:hover{background:var(--sky)}
 .cs-band{padding:var(--s7) 0;scroll-margin-top:var(--s2)}
 .cs-band h2{margin-bottom:var(--s3)}
-.cs-band h3{display:flex;align-items:center;gap:var(--s1);margin:var(--s5) 0 var(--s1)}
-.cs-band h3::before{content:"";flex:none;width:22px;height:22px;background:var(--star) center/contain no-repeat}
-.cs-band h2+h3{margin-top:var(--s3)}
-.cs-band p{max-width:68ch}
+.cs-band h3{display:flex;align-items:flex-start;gap:var(--s1);margin:0;font-size:24px}
+.cs-band h3::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;background:var(--star) center/contain no-repeat}
+/* each subsection: heading on the left, text and images filling the wide column on the right */
+.sub{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:var(--s5);padding:var(--s4) 0;border-top:2px solid var(--line)}
+.cs-band h2+.sub,.cs-band .container>.sub:first-child{border-top:0;padding-top:0}
+.sub-body p{max-width:none}
+.sub-body .figure,.sub-body .actions{margin:0}
+.sub .sub-body>*+*{margin-top:var(--s3)}
 .todo{color:var(--muted)}
 .figure{margin:var(--s3) 0}
 .figure figcaption{font-size:14px;color:var(--muted);margin-top:var(--s2)}
@@ -176,6 +180,7 @@ em{font-style:normal;color:var(--clay);background:var(--squiggle) repeat-x left 
   .hobby.flip img{order:0}
   .band-sand,.cs-band.band-sand{padding:var(--s6) 0}
   .cs-band{padding:var(--s6) 0}
+  .sub{grid-template-columns:minmax(0,1fr);gap:var(--s2)}
 }
 @media(max-width:640px){
   .container{padding:0 var(--s2)}
